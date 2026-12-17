@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "products": {
     "m0": {
       "rating": 4.2,
-      "review_count": 846,
+      "review_count": 851,
       "monthly_buys": "500+"
     },
     "m1": {
@@ -18,7 +18,7 @@
     },
     "m2pro": {
       "rating": 4.4,
-      "review_count": 4175,
+      "review_count": 4346,
       "monthly_buys": "2K+"
     },
     "lockpro": {
