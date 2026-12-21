@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "products": {
     "m0": {
       "rating": 4.2,
@@ -8,12 +8,12 @@
     },
     "m1": {
       "rating": 4.4,
-      "review_count": 9319,
+      "review_count": 9379,
       "monthly_buys": "2K+"
     },
     "m1pro": {
       "rating": 4.4,
-      "review_count": 9185,
+      "review_count": 9379,
       "monthly_buys": "600+"
     },
     "m2pro": {
