@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "products": {
     "m0": {
       "rating": 4.2,
@@ -27,8 +27,8 @@
       "monthly_buys": "50+"
     },
     "lockultra": {
-      "rating": 4.4,
-      "review_count": 247,
+      "rating": 4.3,
+      "review_count": 281,
       "monthly_buys": null
     }
   }
